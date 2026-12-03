@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Чашка рядом</string>
+    <string name="site_url" translatable="false" />
+    <string name="load_error_title" translatable="false">Страница недоступна</string>
+    <string name="load_error_details" translatable="false">Проверьте подключение к интернету и попробуйте снова.</string>
+    <string name="retry" translatable="false">Повторить</string>
+</resources>

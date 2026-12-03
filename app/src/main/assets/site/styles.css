@@ -1,0 +1,54 @@
+* { box-sizing: border-box; }
+:root {
+  color-scheme: light;
+  --cream: #f6efe3;
+  --paper: #fffbf3;
+  --espresso: #271912;
+  --muted: #6d5548;
+  --rust: #913d25;
+  --line: #e3d6c5;
+}
+body { margin: 0; background: var(--cream); color: var(--espresso); font-family: system-ui, sans-serif; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--rust); outline-offset: 4px; }
+.top { max-width: 760px; margin: auto; padding: 18px 21px 14px; display: flex; align-items: center; justify-content: space-between; }
+.wordmark { display: inline-flex; align-items: center; gap: 9px; font: 700 1.22rem Georgia, serif; text-decoration: none; }
+.bean { display: inline-block; width: 23px; height: 18px; border-radius: 58% 48%; background: var(--rust); transform: rotate(-30deg); position: relative; flex: none; }
+.bean::after { content: ""; position: absolute; inset: 5px 4px; border-top: 2px solid #f6ddbf; border-radius: 80% 0; transform: rotate(-11deg); }
+.demo { color: var(--muted); border: 1px solid var(--line); padding: 3px 8px; border-radius: 999px; font-size: .74rem; }
+.content { max-width: 760px; margin: auto; padding: 15px 20px 90px; }
+.intro { padding: 16px 1px 22px; }
+.intro.short { padding-bottom: 11px; }
+.eyebrow { margin: 0 0 12px; color: var(--rust); font-size: .72rem; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; }
+h1 { margin: 0; font: 700 clamp(2.25rem, 9vw, 3.4rem)/1.02 Georgia, serif; letter-spacing: -.055em; }
+.lead { margin: 15px 0 19px; max-width: 34rem; font-size: .95rem; line-height: 1.5; color: var(--muted); }
+.primary { display: inline-flex; gap: 17px; align-items: center; padding: 11px 15px; min-height: 44px; background: var(--rust); border-radius: 12px; color: white; font-weight: 650; font-size: .88rem; text-decoration: none; }
+.hero { position: relative; margin: 0; border-radius: 17px; overflow: hidden; background: #cba984; }
+.hero img { width: 100%; height: clamp(165px, 51vw, 340px); object-fit: cover; object-position: center 54%; display: block; }
+.hero figcaption { position: absolute; bottom: 10px; left: 10px; color: var(--espresso); background: var(--paper); padding: 6px 9px; border-radius: 7px; font-size: .7rem; }
+.visit { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 13px; border: 1px solid var(--line); border-radius: 12px; padding: 11px 13px; text-decoration: none; background: var(--paper); }
+.visit strong { display: block; font-size: .85rem; }
+small { display: block; color: var(--muted); font-size: .74rem; line-height: 1.35; }
+.visit small { margin-top: 4px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 15px; }
+.chips a { background: #eddfd0; color: var(--espresso); text-decoration: none; padding: 7px 11px; border-radius: 999px; font-size: .85rem; }
+.menu-card { margin-bottom: 12px; background: var(--paper); border: 1px solid var(--line); border-radius: 15px; padding: 13px 14px; scroll-margin-top: 10px; }
+.menu-card h2 { margin: 0 0 7px; font: 700 1.35rem Georgia, serif; }
+.menu-card ul { list-style: none; margin: 0; padding: 0; }
+.menu-card li { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-top: 1px solid var(--line); }
+.menu-card li strong, .menu-card li b { font-size: .88rem; }
+.menu-card li b { white-space: nowrap; color: var(--rust); }
+.menu-card li small { margin-top: 2px; }
+.contacts p { margin: 7px 0 4px; }
+.contacts dl { display: grid; grid-template-columns: 1fr auto; gap: 11px 9px; align-items: center; margin: 10px 0 4px; font-size: .85rem; }
+.contacts dd { margin: 0; font-weight: 700; white-space: nowrap; }
+.tabs { position: fixed; inset: auto 0 0; border-top: 1px solid var(--line); background: var(--paper); }
+.tab-inner { max-width: 760px; margin: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; padding: 7px 16px 8px; }
+.tabs a { text-align: center; align-content: center; min-height: 42px; padding: 8px 2px; color: var(--muted); font-size: .82rem; font-weight: 650; text-decoration: none; border-radius: 10px; }
+.tabs a[aria-current="page"] { background: #f4dfd0; color: #752b18; }
+@media (max-width: 340px) {
+  .top { padding-inline: 14px; }
+  .content { padding-inline: 14px; }
+  h1 { font-size: 2rem; }
+}
+@media (min-width: 700px) { .content { padding-inline: 22px; } }
